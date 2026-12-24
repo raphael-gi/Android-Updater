@@ -38,7 +38,7 @@ afterEvaluate {
                 from(components["release"])
                 groupId = "com.github.raphael-gi"
                 artifactId = "updater.core"
-                version = "1.0"
+                version = project.version.toString()
             }
         }
     }
