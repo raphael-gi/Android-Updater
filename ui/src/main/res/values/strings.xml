@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="updater_update_available">Update available</string>
+    <string name="updater_update_version_ready">Version %1$s is ready to install.</string>
+    <string name="updater_update_always_automatically">Always install updates automatically</string>
+    <string name="updater_update">Update</string>
+    <string name="updater_update_not_now">Not now</string>
+    <string name="updater_update_never">Don\'t check for updates</string>
+    <string name="updater_update_more_details">More details</string>
+    <string name="updater_update_details">A newer version of this app was published on GitHub. It is downloaded directly from the developer\'s releases and installed outside of the Play Store.</string>
+</resources>
