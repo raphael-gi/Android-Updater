@@ -30,3 +30,16 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     testImplementation(libs.junit)
 }
+
+afterEvaluate {
+    publishing {
+        publications {
+            register<MavenPublication>("release") {
+                from(components["release"])
+                groupId = "com.github.raphael-gi"
+                artifactId = "updater.core"
+                version = "1.0"
+            }
+        }
+    }
+}

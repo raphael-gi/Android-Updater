@@ -42,3 +42,16 @@ dependencies {
 
     testImplementation(libs.junit)
 }
+
+afterEvaluate {
+    publishing {
+        publications {
+            register<MavenPublication>("release") {
+                from(components["release"])
+                groupId = "com.github.raphael-gi"
+                artifactId = "updater.ui"
+                version = "1.0"
+            }
+        }
+    }
+}
